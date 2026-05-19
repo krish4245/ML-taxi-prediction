@@ -1,0 +1,656 @@
+{
+  "Weekday Morning Rush": [
+    {
+      "time": "07:00 AM",
+      "timestamp": "2026-04-14 07:00:00",
+      "actual": {
+        "Manhattan": 107,
+        "Brooklyn": 43,
+        "Queens": 25,
+        "JFK": 12,
+        "LaGuardia": 8
+      },
+      "predicted": {
+        "Manhattan": 122,
+        "Brooklyn": 49,
+        "Queens": 29,
+        "JFK": 13,
+        "LaGuardia": 9
+      }
+    },
+    {
+      "time": "08:00 AM",
+      "timestamp": "2026-04-14 08:00:00",
+      "actual": {
+        "Manhattan": 181,
+        "Brooklyn": 50,
+        "Queens": 36,
+        "JFK": 8,
+        "LaGuardia": 3
+      },
+      "predicted": {
+        "Manhattan": 165,
+        "Brooklyn": 46,
+        "Queens": 33,
+        "JFK": 8,
+        "LaGuardia": 3
+      }
+    },
+    {
+      "time": "09:00 AM",
+      "timestamp": "2026-04-14 09:00:00",
+      "actual": {
+        "Manhattan": 119,
+        "Brooklyn": 33,
+        "Queens": 24,
+        "JFK": 5,
+        "LaGuardia": 2
+      },
+      "predicted": {
+        "Manhattan": 164,
+        "Brooklyn": 45,
+        "Queens": 33,
+        "JFK": 8,
+        "LaGuardia": 3
+      }
+    },
+    {
+      "time": "10:00 AM",
+      "timestamp": "2026-04-14 10:00:00",
+      "actual": {
+        "Manhattan": 114,
+        "Brooklyn": 46,
+        "Queens": 27,
+        "JFK": 12,
+        "LaGuardia": 8
+      },
+      "predicted": {
+        "Manhattan": 112,
+        "Brooklyn": 45,
+        "Queens": 26,
+        "JFK": 12,
+        "LaGuardia": 8
+      }
+    },
+    {
+      "time": "11:00 AM",
+      "timestamp": "2026-04-14 11:00:00",
+      "actual": {
+        "Manhattan": 96,
+        "Brooklyn": 38,
+        "Queens": 23,
+        "JFK": 10,
+        "LaGuardia": 7
+      },
+      "predicted": {
+        "Manhattan": 101,
+        "Brooklyn": 40,
+        "Queens": 24,
+        "JFK": 11,
+        "LaGuardia": 7
+      }
+    },
+    {
+      "time": "12:00 PM",
+      "timestamp": "2026-04-14 12:00:00",
+      "actual": {
+        "Manhattan": 94,
+        "Brooklyn": 42,
+        "Queens": 25,
+        "JFK": 19,
+        "LaGuardia": 11
+      },
+      "predicted": {
+        "Manhattan": 89,
+        "Brooklyn": 40,
+        "Queens": 24,
+        "JFK": 18,
+        "LaGuardia": 11
+      }
+    },
+    {
+      "time": "01:00 PM",
+      "timestamp": "2026-04-14 13:00:00",
+      "actual": {
+        "Manhattan": 95,
+        "Brooklyn": 42,
+        "Queens": 25,
+        "JFK": 19,
+        "LaGuardia": 12
+      },
+      "predicted": {
+        "Manhattan": 89,
+        "Brooklyn": 40,
+        "Queens": 24,
+        "JFK": 18,
+        "LaGuardia": 11
+      }
+    },
+    {
+      "time": "02:00 PM",
+      "timestamp": "2026-04-14 14:00:00",
+      "actual": {
+        "Manhattan": 78,
+        "Brooklyn": 35,
+        "Queens": 21,
+        "JFK": 16,
+        "LaGuardia": 10
+      },
+      "predicted": {
+        "Manhattan": 93,
+        "Brooklyn": 42,
+        "Queens": 25,
+        "JFK": 19,
+        "LaGuardia": 11
+      }
+    },
+    {
+      "time": "03:00 PM",
+      "timestamp": "2026-04-14 15:00:00",
+      "actual": {
+        "Manhattan": 86,
+        "Brooklyn": 39,
+        "Queens": 23,
+        "JFK": 18,
+        "LaGuardia": 11
+      },
+      "predicted": {
+        "Manhattan": 97,
+        "Brooklyn": 44,
+        "Queens": 26,
+        "JFK": 20,
+        "LaGuardia": 12
+      }
+    },
+    {
+      "time": "04:00 PM",
+      "timestamp": "2026-04-14 16:00:00",
+      "actual": {
+        "Manhattan": 121,
+        "Brooklyn": 48,
+        "Queens": 29,
+        "JFK": 13,
+        "LaGuardia": 9
+      },
+      "predicted": {
+        "Manhattan": 124,
+        "Brooklyn": 50,
+        "Queens": 29,
+        "JFK": 14,
+        "LaGuardia": 9
+      }
+    },
+    {
+      "time": "05:00 PM",
+      "timestamp": "2026-04-14 17:00:00",
+      "actual": {
+        "Manhattan": 204,
+        "Brooklyn": 57,
+        "Queens": 41,
+        "JFK": 9,
+        "LaGuardia": 3
+      },
+      "predicted": {
+        "Manhattan": 166,
+        "Brooklyn": 46,
+        "Queens": 33,
+        "JFK": 8,
+        "LaGuardia": 3
+      }
+    },
+    {
+      "time": "06:00 PM",
+      "timestamp": "2026-04-14 18:00:00",
+      "actual": {
+        "Manhattan": 164,
+        "Brooklyn": 46,
+        "Queens": 33,
+        "JFK": 8,
+        "LaGuardia": 3
+      },
+      "predicted": {
+        "Manhattan": 167,
+        "Brooklyn": 46,
+        "Queens": 33,
+        "JFK": 8,
+        "LaGuardia": 3
+      }
+    }
+  ],
+  "Weekend Night Out": [
+    {
+      "time": "06:00 PM",
+      "timestamp": "2026-04-17 18:00:00",
+      "actual": {
+        "Manhattan": 154,
+        "Brooklyn": 43,
+        "Queens": 31,
+        "JFK": 7,
+        "LaGuardia": 2
+      },
+      "predicted": {
+        "Manhattan": 177,
+        "Brooklyn": 49,
+        "Queens": 35,
+        "JFK": 8,
+        "LaGuardia": 3
+      }
+    },
+    {
+      "time": "07:00 PM",
+      "timestamp": "2026-04-17 19:00:00",
+      "actual": {
+        "Manhattan": 129,
+        "Brooklyn": 58,
+        "Queens": 34,
+        "JFK": 26,
+        "LaGuardia": 16
+      },
+      "predicted": {
+        "Manhattan": 120,
+        "Brooklyn": 54,
+        "Queens": 32,
+        "JFK": 24,
+        "LaGuardia": 15
+      }
+    },
+    {
+      "time": "08:00 PM",
+      "timestamp": "2026-04-17 20:00:00",
+      "actual": {
+        "Manhattan": 106,
+        "Brooklyn": 48,
+        "Queens": 28,
+        "JFK": 22,
+        "LaGuardia": 13
+      },
+      "predicted": {
+        "Manhattan": 111,
+        "Brooklyn": 50,
+        "Queens": 30,
+        "JFK": 23,
+        "LaGuardia": 14
+      }
+    },
+    {
+      "time": "09:00 PM",
+      "timestamp": "2026-04-17 21:00:00",
+      "actual": {
+        "Manhattan": 98,
+        "Brooklyn": 63,
+        "Queens": 27,
+        "JFK": 13,
+        "LaGuardia": 8
+      },
+      "predicted": {
+        "Manhattan": 100,
+        "Brooklyn": 64,
+        "Queens": 28,
+        "JFK": 13,
+        "LaGuardia": 9
+      }
+    },
+    {
+      "time": "10:00 PM",
+      "timestamp": "2026-04-17 22:00:00",
+      "actual": {
+        "Manhattan": 117,
+        "Brooklyn": 75,
+        "Queens": 32,
+        "JFK": 15,
+        "LaGuardia": 10
+      },
+      "predicted": {
+        "Manhattan": 93,
+        "Brooklyn": 59,
+        "Queens": 26,
+        "JFK": 12,
+        "LaGuardia": 8
+      }
+    },
+    {
+      "time": "11:00 PM",
+      "timestamp": "2026-04-17 23:00:00",
+      "actual": {
+        "Manhattan": 104,
+        "Brooklyn": 66,
+        "Queens": 29,
+        "JFK": 13,
+        "LaGuardia": 9
+      },
+      "predicted": {
+        "Manhattan": 93,
+        "Brooklyn": 59,
+        "Queens": 26,
+        "JFK": 12,
+        "LaGuardia": 8
+      }
+    },
+    {
+      "time": "12:00 AM",
+      "timestamp": "2026-04-18 00:00:00",
+      "actual": {
+        "Manhattan": 93,
+        "Brooklyn": 59,
+        "Queens": 26,
+        "JFK": 12,
+        "LaGuardia": 8
+      },
+      "predicted": {
+        "Manhattan": 93,
+        "Brooklyn": 59,
+        "Queens": 26,
+        "JFK": 12,
+        "LaGuardia": 8
+      }
+    },
+    {
+      "time": "01:00 AM",
+      "timestamp": "2026-04-18 01:00:00",
+      "actual": {
+        "Manhattan": 95,
+        "Brooklyn": 61,
+        "Queens": 26,
+        "JFK": 12,
+        "LaGuardia": 8
+      },
+      "predicted": {
+        "Manhattan": 90,
+        "Brooklyn": 58,
+        "Queens": 25,
+        "JFK": 12,
+        "LaGuardia": 8
+      }
+    },
+    {
+      "time": "02:00 AM",
+      "timestamp": "2026-04-18 02:00:00",
+      "actual": {
+        "Manhattan": 77,
+        "Brooklyn": 49,
+        "Queens": 21,
+        "JFK": 10,
+        "LaGuardia": 7
+      },
+      "predicted": {
+        "Manhattan": 87,
+        "Brooklyn": 56,
+        "Queens": 24,
+        "JFK": 11,
+        "LaGuardia": 7
+      }
+    },
+    {
+      "time": "03:00 AM",
+      "timestamp": "2026-04-18 03:00:00",
+      "actual": {
+        "Manhattan": 85,
+        "Brooklyn": 34,
+        "Queens": 20,
+        "JFK": 9,
+        "LaGuardia": 6
+      },
+      "predicted": {
+        "Manhattan": 74,
+        "Brooklyn": 29,
+        "Queens": 17,
+        "JFK": 8,
+        "LaGuardia": 5
+      }
+    },
+    {
+      "time": "04:00 AM",
+      "timestamp": "2026-04-18 04:00:00",
+      "actual": {
+        "Manhattan": 68,
+        "Brooklyn": 27,
+        "Queens": 16,
+        "JFK": 7,
+        "LaGuardia": 5
+      },
+      "predicted": {
+        "Manhattan": 64,
+        "Brooklyn": 26,
+        "Queens": 15,
+        "JFK": 7,
+        "LaGuardia": 5
+      }
+    },
+    {
+      "time": "05:00 AM",
+      "timestamp": "2026-04-18 05:00:00",
+      "actual": {
+        "Manhattan": 73,
+        "Brooklyn": 29,
+        "Queens": 17,
+        "JFK": 8,
+        "LaGuardia": 5
+      },
+      "predicted": {
+        "Manhattan": 87,
+        "Brooklyn": 35,
+        "Queens": 21,
+        "JFK": 9,
+        "LaGuardia": 6
+      }
+    }
+  ],
+  "Sunday Midday": [
+    {
+      "time": "10:00 AM",
+      "timestamp": "2026-04-19 10:00:00",
+      "actual": {
+        "Manhattan": 89,
+        "Brooklyn": 35,
+        "Queens": 21,
+        "JFK": 10,
+        "LaGuardia": 6
+      },
+      "predicted": {
+        "Manhattan": 112,
+        "Brooklyn": 45,
+        "Queens": 26,
+        "JFK": 12,
+        "LaGuardia": 8
+      }
+    },
+    {
+      "time": "11:00 AM",
+      "timestamp": "2026-04-19 11:00:00",
+      "actual": {
+        "Manhattan": 85,
+        "Brooklyn": 34,
+        "Queens": 20,
+        "JFK": 9,
+        "LaGuardia": 6
+      },
+      "predicted": {
+        "Manhattan": 97,
+        "Brooklyn": 39,
+        "Queens": 23,
+        "JFK": 11,
+        "LaGuardia": 7
+      }
+    },
+    {
+      "time": "12:00 PM",
+      "timestamp": "2026-04-19 12:00:00",
+      "actual": {
+        "Manhattan": 74,
+        "Brooklyn": 33,
+        "Queens": 20,
+        "JFK": 15,
+        "LaGuardia": 9
+      },
+      "predicted": {
+        "Manhattan": 78,
+        "Brooklyn": 35,
+        "Queens": 21,
+        "JFK": 16,
+        "LaGuardia": 10
+      }
+    },
+    {
+      "time": "01:00 PM",
+      "timestamp": "2026-04-19 13:00:00",
+      "actual": {
+        "Manhattan": 85,
+        "Brooklyn": 38,
+        "Queens": 23,
+        "JFK": 17,
+        "LaGuardia": 10
+      },
+      "predicted": {
+        "Manhattan": 74,
+        "Brooklyn": 33,
+        "Queens": 20,
+        "JFK": 15,
+        "LaGuardia": 9
+      }
+    },
+    {
+      "time": "02:00 PM",
+      "timestamp": "2026-04-19 14:00:00",
+      "actual": {
+        "Manhattan": 74,
+        "Brooklyn": 33,
+        "Queens": 20,
+        "JFK": 15,
+        "LaGuardia": 9
+      },
+      "predicted": {
+        "Manhattan": 76,
+        "Brooklyn": 34,
+        "Queens": 20,
+        "JFK": 16,
+        "LaGuardia": 9
+      }
+    },
+    {
+      "time": "03:00 PM",
+      "timestamp": "2026-04-19 15:00:00",
+      "actual": {
+        "Manhattan": 88,
+        "Brooklyn": 40,
+        "Queens": 23,
+        "JFK": 18,
+        "LaGuardia": 11
+      },
+      "predicted": {
+        "Manhattan": 84,
+        "Brooklyn": 38,
+        "Queens": 22,
+        "JFK": 17,
+        "LaGuardia": 10
+      }
+    },
+    {
+      "time": "04:00 PM",
+      "timestamp": "2026-04-19 16:00:00",
+      "actual": {
+        "Manhattan": 95,
+        "Brooklyn": 38,
+        "Queens": 22,
+        "JFK": 10,
+        "LaGuardia": 7
+      },
+      "predicted": {
+        "Manhattan": 118,
+        "Brooklyn": 47,
+        "Queens": 28,
+        "JFK": 13,
+        "LaGuardia": 9
+      }
+    },
+    {
+      "time": "05:00 PM",
+      "timestamp": "2026-04-19 17:00:00",
+      "actual": {
+        "Manhattan": 138,
+        "Brooklyn": 55,
+        "Queens": 33,
+        "JFK": 15,
+        "LaGuardia": 10
+      },
+      "predicted": {
+        "Manhattan": 134,
+        "Brooklyn": 53,
+        "Queens": 32,
+        "JFK": 15,
+        "LaGuardia": 10
+      }
+    },
+    {
+      "time": "06:00 PM",
+      "timestamp": "2026-04-19 18:00:00",
+      "actual": {
+        "Manhattan": 106,
+        "Brooklyn": 42,
+        "Queens": 25,
+        "JFK": 12,
+        "LaGuardia": 8
+      },
+      "predicted": {
+        "Manhattan": 135,
+        "Brooklyn": 54,
+        "Queens": 32,
+        "JFK": 15,
+        "LaGuardia": 10
+      }
+    },
+    {
+      "time": "07:00 PM",
+      "timestamp": "2026-04-19 19:00:00",
+      "actual": {
+        "Manhattan": 101,
+        "Brooklyn": 46,
+        "Queens": 27,
+        "JFK": 21,
+        "LaGuardia": 12
+      },
+      "predicted": {
+        "Manhattan": 108,
+        "Brooklyn": 49,
+        "Queens": 29,
+        "JFK": 22,
+        "LaGuardia": 13
+      }
+    },
+    {
+      "time": "08:00 PM",
+      "timestamp": "2026-04-19 20:00:00",
+      "actual": {
+        "Manhattan": 110,
+        "Brooklyn": 50,
+        "Queens": 29,
+        "JFK": 22,
+        "LaGuardia": 14
+      },
+      "predicted": {
+        "Manhattan": 99,
+        "Brooklyn": 44,
+        "Queens": 26,
+        "JFK": 20,
+        "LaGuardia": 12
+      }
+    },
+    {
+      "time": "09:00 PM",
+      "timestamp": "2026-04-19 21:00:00",
+      "actual": {
+        "Manhattan": 102,
+        "Brooklyn": 41,
+        "Queens": 24,
+        "JFK": 11,
+        "LaGuardia": 7
+      },
+      "predicted": {
+        "Manhattan": 97,
+        "Brooklyn": 39,
+        "Queens": 23,
+        "JFK": 11,
+        "LaGuardia": 7
+      }
+    }
+  ]
+}

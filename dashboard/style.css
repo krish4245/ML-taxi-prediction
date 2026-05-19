@@ -1,0 +1,464 @@
+/* Custom Premium Styles for 3D NYC Taxi Demand Forecaster */
+
+:root {
+    --bg-dark: #08090c;
+    --panel-bg: rgba(16, 20, 30, 0.7);
+    --border-color: rgba(102, 252, 241, 0.15);
+    --neon-cyan: #00f2fe;
+    --neon-blue: #4facfe;
+    --neon-green: #39ff14;
+    --text-white: #ffffff;
+    --text-gray: #a0aec0;
+    --text-muted: #4a5568;
+    --glass-blur: blur(12px);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-gray);
+    font-family: 'Outfit', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Dashboard Grid Layout */
+.dashboard-container {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    background: var(--panel-bg);
+    backdrop-filter: var(--glass-blur);
+    border-right: 1px solid var(--border-color);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    z-index: 10;
+    overflow-y: auto;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    font-size: 1.8rem;
+}
+
+.brand h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    background: linear-gradient(135deg, var(--neon-cyan) 0%, var(--neon-blue) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.sidebar h3 {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--neon-cyan);
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.section-desc {
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+/* Scenario Buttons */
+.scenario-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.scen-btn {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--text-gray);
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scen-btn:hover {
+    background: rgba(102, 252, 241, 0.05);
+    border-color: rgba(102, 252, 241, 0.3);
+    color: var(--text-white);
+}
+
+.scen-btn.active {
+    background: linear-gradient(135deg, rgba(0, 242, 254, 0.15) 0%, rgba(79, 172, 254, 0.15) 100%);
+    border-color: var(--neon-cyan);
+    color: var(--text-white);
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.2);
+}
+
+/* Metrics Cards */
+.metrics-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.metric-card {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    transition: all 0.3s;
+}
+
+.metric-card.glow-cyan {
+    border-left: 4px solid var(--neon-cyan);
+}
+
+.metric-card.glow-white {
+    border-left: 4px solid #a0aec0;
+}
+
+.metric-card .met-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-gray);
+}
+
+.metric-card .met-val {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-white);
+}
+
+.metric-card .met-sub {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.metric-card .highlight-green {
+    color: var(--neon-green);
+}
+
+/* Legend Styling */
+.legend-panel {
+    margin-top: auto;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+}
+
+.legend-box {
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+}
+
+.legend-box.predicted-box {
+    background: var(--neon-cyan);
+    box-shadow: 0 0 8px var(--neon-cyan);
+}
+
+.legend-box.actual-box {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1.5px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Main Viewport */
+.main-viewport {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.viewport-header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-white);
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.viewport-header p {
+    font-size: 0.9rem;
+    color: var(--text-gray);
+}
+
+/* 3D Scene Container */
+.scene-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1200px; /* Creates depth perception for 3D elements */
+    width: 100%;
+    height: 100%;
+}
+
+.isometric-map {
+    position: relative;
+    width: 700px;
+    height: 500px;
+    background: rgba(16, 20, 30, 0.4);
+    border: 2px solid rgba(102, 252, 241, 0.1);
+    border-radius: 20px;
+    transform: rotateX(60deg) rotateZ(-45deg);
+    transform-style: preserve-3d;
+    box-shadow: -50px 50px 100px rgba(0, 0, 0, 0.5);
+    transition: transform 0.5s ease-out;
+}
+
+/* Isometric Floor Lines */
+.grid-floor {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: 50px 50px;
+    background-image: 
+        linear-gradient(to right, rgba(102, 252, 241, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(102, 252, 241, 0.05) 1px, transparent 1px);
+    border-radius: 20px;
+}
+
+/* 3D Columns and Zones */
+.map-zone {
+    position: absolute;
+    transform-style: preserve-3d;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Floating labels rotated back to look flat or face the camera */
+.zone-label {
+    position: absolute;
+    top: -25px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--neon-cyan);
+    background: rgba(11, 12, 16, 0.8);
+    padding: 3px 8px;
+    border-radius: 4px;
+    border: 1px solid rgba(102, 252, 241, 0.3);
+    text-shadow: 0 0 5px rgba(0,0,0,0.5);
+    white-space: nowrap;
+    transform: rotateZ(45deg) rotateX(-60deg) scale(0.9); /* Undoes isometric rotation to face viewer */
+    pointer-events: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.bar-pair {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    height: 200px; /* visual limit */
+    transform-style: preserve-3d;
+}
+
+/* 3D Bar Structure */
+.bar {
+    position: relative;
+    width: 18px;
+    transform-style: preserve-3d;
+    height: 0px; /* Animated via script */
+    transform-origin: bottom center;
+}
+
+.bar .face {
+    position: absolute;
+    width: 100%;
+    transform-style: preserve-3d;
+}
+
+/* Predicted Column Styling (Glowing Blue/Cyan) */
+.bar.predicted .face.front {
+    height: 100%;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0, 242, 254, 0.2), var(--neon-cyan));
+    transform: rotateY(0deg) translateZ(9px);
+}
+
+.bar.predicted .face.side {
+    height: 100%;
+    bottom: 0;
+    width: 18px;
+    background: linear-gradient(to top, rgba(79, 172, 254, 0.2), var(--neon-blue));
+    transform: rotateY(90deg) translateZ(9px);
+}
+
+.bar.predicted .face.top {
+    height: 18px;
+    top: 0;
+    background: #ffffff;
+    box-shadow: 0 0 10px var(--neon-cyan);
+    transform: rotateX(90deg) translateZ(9px);
+}
+
+/* Actual Column Styling (Translucent Wireframe Gray) */
+.bar.actual .face.front {
+    height: 100%;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transform: rotateY(0deg) translateZ(9px);
+}
+
+.bar.actual .face.side {
+    height: 100%;
+    bottom: 0;
+    width: 18px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transform: rotateY(90deg) translateZ(9px);
+}
+
+.bar.actual .face.top {
+    height: 18px;
+    top: 0;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    transform: rotateX(90deg) translateZ(9px);
+}
+
+/* Timeline Controls Footer */
+.timeline-footer {
+    background: var(--panel-bg);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.control-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Play/Pause Button */
+.play-btn {
+    background: linear-gradient(135deg, var(--neon-cyan) 0%, var(--neon-blue) 100%);
+    border: none;
+    color: #0b0c10;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.3);
+    white-space: nowrap;
+}
+
+.play-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
+}
+
+.play-btn.playing {
+    background: #ffffff;
+    box-shadow: 0 0 15px rgba(255,255,255,0.3);
+}
+
+/* Timeline Slider */
+.slider-container {
+    flex-grow: 1;
+    position: relative;
+    padding-top: 10px;
+}
+
+.neon-slider {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.1);
+    outline: none;
+    cursor: pointer;
+}
+
+.neon-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--neon-cyan);
+    box-shadow: 0 0 10px var(--neon-cyan);
+    border: 2px solid #ffffff;
+    cursor: pointer;
+    transition: all 0.1s;
+}
+
+.neon-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+.slider-ticks {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 4px 0 4px;
+}
+
+.slider-ticks span {
+    font-size: 0.75rem;
+    color: var(--text-gray);
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.slider-ticks span:hover {
+    color: var(--neon-cyan);
+}
+
+.slider-ticks span.active {
+    color: var(--neon-cyan);
+    font-weight: 700;
+}
+
+.timeline-desc {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}

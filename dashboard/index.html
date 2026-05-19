@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚕 3D NYC Taxi Demand Forecaster</title>
+    <!-- Google Fonts for premium typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Futuristic Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-icon">🚕</span>
+                <h2>CYBERMETRIC</h2>
+            </div>
+            
+            <div class="scenarios-panel">
+                <h3>Select Scenario</h3>
+                <p class="section-desc">Test the ML models under different city traffic conditions:</p>
+                <div class="scenario-buttons">
+                    <button class="scen-btn active" data-scenario="Weekday Morning Rush">Weekday Morning Rush</button>
+                    <button class="scen-btn" data-scenario="Weekend Night Out">Weekend Night Out</button>
+                    <button class="scen-btn" data-scenario="Sunday Midday">Sunday Midday</button>
+                </div>
+            </div>
+            
+            <div class="metrics-panel">
+                <h3>Live Statistics</h3>
+                
+                <div class="metric-card">
+                    <span class="met-label">Target Timestamp</span>
+                    <span class="met-val" id="metric-time">08:00 AM</span>
+                    <span class="met-sub" id="metric-date">2026-05-19</span>
+                </div>
+                
+                <div class="metric-card glow-cyan">
+                    <span class="met-label">Predicted Rides (Total)</span>
+                    <span class="met-val" id="metric-pred">0</span>
+                </div>
+                
+                <div class="metric-card glow-white">
+                    <span class="met-label">Actual Rides (Total)</span>
+                    <span class="met-val" id="metric-actual">0</span>
+                </div>
+                
+                <div class="metric-card">
+                    <span class="met-label">Prediction Error (MAPE)</span>
+                    <span class="met-val highlight-green" id="metric-error">0.00%</span>
+                </div>
+            </div>
+            
+            <div class="legend-panel">
+                <h3>Map Legend</h3>
+                <div class="legend-item">
+                    <div class="legend-box predicted-box"></div>
+                    <span>Predicted Demand (ML)</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-box actual-box"></div>
+                    <span>Actual Demand (Real)</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Viewport containing the 3D Map -->
+        <main class="main-viewport">
+            <header class="viewport-header">
+                <h1>3D TAXI DEMAND PREDICTIVE MAP</h1>
+                <p>Isometric Projection of Predicted vs. Actual Taxi Bookings across New York City Zones</p>
+            </header>
+            
+            <!-- The 3D Scene Wrapper -->
+            <div class="scene-wrapper">
+                <div class="isometric-map" id="map-grid">
+                    
+                    <!-- Map Base Grid Gridlines -->
+                    <div class="grid-floor"></div>
+                    
+                    <!-- Manhattan -->
+                    <div class="map-zone" style="top: 40%; left: 45%;" data-zone="Manhattan">
+                        <div class="zone-label">Manhattan</div>
+                        <div class="bar-pair">
+                            <div class="bar actual" id="bar-Manhattan-actual"><div class="face top"></div><div class="face front"></div><div class="face side"></div></div>
+                            <div class="bar predicted" id="bar-Manhattan-pred"><div class="face top"></div><div class="face front"></div><div class="face side"></div></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Brooklyn -->
+                    <div class="map-zone" style="top: 65%; left: 55%;" data-zone="Brooklyn">
+                        <div class="zone-label">Brooklyn</div>
+                        <div class="bar-pair">
+                            <div class="bar actual" id="bar-Brooklyn-actual"><div class="face top"></div><div class="face front"></div><div class="face side"></div></div>
+                            <div class="bar predicted" id="bar-Brooklyn-pred"><div class="face top"></div><div class="face front"></div><div class="face side"></div></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Queens -->
+                    <div class="map-zone" style="top: 50%; left: 70%;" data-zone="Queens">
+                        <div class="zone-label">Queens</div>
+                        <div class="bar-pair">
+                            <div class="bar actual" id="bar-Queens-actual"><div class="face top"></div><div class="face front"></div><div class="face side"></div></div>
+                            <div class="bar predicted" id="bar-Queens-pred"><div class="face top"></div><div class="face front"></div><div class="face side"></div></div>
+                        </div>
+                    </div>
+                    
+                    <!-- JFK Airport -->
+                    <div class="map-zone" style="top: 75%; left: 75%;" data-zone="JFK">
+                        <div class="zone-label">JFK Airport</div>
+                        <div class="bar-pair">
+                            <div class="bar actual" id="bar-JFK-actual"><div class="face top"></div><div class="face front"></div><div class="face side"></div></div>
+                            <div class="bar predicted" id="bar-JFK-pred"><div class="face top"></div><div class="face front"></div><div class="face side"></div></div>
+                        </div>
+                    </div>
+                    
+                    <!-- LaGuardia Airport -->
+                    <div class="map-zone" style="top: 32%; left: 62%;" data-zone="LaGuardia">
+                        <div class="zone-label">LaGuardia</div>
+                        <div class="bar-pair">
+                            <div class="bar actual" id="bar-LaGuardia-actual"><div class="face top"></div><div class="face front"></div><div class="face side"></div></div>
+                            <div class="bar predicted" id="bar-LaGuardia-pred"><div class="face top"></div><div class="face front"></div><div class="face side"></div></div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <!-- Timeline Controls Footer -->
+            <footer class="timeline-footer">
+                <div class="control-row">
+                    <button class="play-btn" id="play-pause">Play Simulation</button>
+                    <div class="slider-container">
+                        <input type="range" id="timeline-slider" min="0" max="11" value="0" class="neon-slider">
+                        <div class="slider-ticks" id="slider-ticks">
+                            <!-- Ticks will be added by JS -->
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-desc">
+                    <span>* Hover over 3D columns to view exact ride counts. Move the slider to see predictions shift through the 12-hour window.</span>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Anime.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
